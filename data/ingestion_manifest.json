@@ -1,6 +1,6 @@
 {
-  "run_id": "46754823587",
-  "pipeline_run_at": "2026-12-01T22:03:21Z",
+  "run_id": "46761200316",
+  "pipeline_run_at": "2026-12-01T22:38:54Z",
   "triggered_by": "workflow_dispatch",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_version": "2026-04",
