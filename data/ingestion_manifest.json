@@ -1,15 +1,15 @@
 {
-  "run_id": "49682268197",
-  "pipeline_run_at": "2026-12-16T00:24:32Z",
+  "run_id": "49824645624",
+  "pipeline_run_at": "2026-12-16T14:55:19Z",
   "triggered_by": "workflow_dispatch",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_version": "2026-04",
   "counts": {
-    "new": 149,
+    "new": 131,
     "updated": 0,
-    "unchanged": 275,
-    "deleted": 149,
-    "total_in_collection": 4466
+    "unchanged": 293,
+    "deleted": 131,
+    "total_in_collection": 4562
   },
   "urls_processed": 36,
   "chunk_ids": [
@@ -49,18 +49,18 @@
     "9b91089ce04f1162add64582ec15ef08faae98e20c90dcebf1cd86842493575f",
     "8a0002ba5dba9ac6b92a97a04cf1e2f66b29279cf87977dea65d87c80f832187",
     "4fbbc449c53bd4e38361c27b32f2047f34492c7c66ffb5423aac31fbdff87485",
-    "31ee605c46ed549f5d41a5c6a5c014e647ab769886fd9648dfff7ccd1ebdc121",
-    "5515f05dea9ce2ff904d84ce1c943dd56d1cefc6a8adb59d41f2f62a2fefad6f",
-    "2b84e78715ea66253784ebe3c7e21284d1b0cee47ed808d639772f5f439f4114",
-    "8a9ad0cbeacdbd2a27538b7f59b62073e534681ab4a19922bc30fafc58a132c3",
-    "d6e42b10e50bc343ccc5ecaec11b39e0d307e10e96084cd0fc80c87cfbb4e786",
-    "f92ed423ed46b6971e1792bddb7f87797b47218793ddd60658235c35e219b00f",
-    "ef10a4b8684402316ec97493242ea3ab1867563d3781256088f5e17936107e50",
-    "55cec5abb6671f2c2e358f6712840c919a60258338612d5a5c411df5e91ac94f",
-    "c8382cabf3d3696d2d2a44d6071d3810265afaa7dacb7271d94c457fddb4b32f",
-    "3803bb8523d057d45af0926e9a162789f01082c8c0c5a50d403d9d547f0a3e7d",
-    "3656ba0cd7ebe2ef2b3978656e2a316b041a21e85e2590ac8cd617e919105c5e",
-    "2419b1b321d12fba2357c62892156b0282df6f3e0dd851c1b6e7ca86b4354d2a",
+    "7d989b93498406d780e1a17bb69156a63e303daab1beb1b20d422af78361237e",
+    "8067121f9a069b4070eb9bb56d80f8d997cddff76602d07a9ec0fa810ae9b52f",
+    "ccee2293bf8fc07b11025ecab65edca2d1be1cd64dc7bfa2506edae3cfe63bc4",
+    "afcd012b054a886247c520bd66481fc20047453c708ba6c2895b97ec9423bdb0",
+    "9c419cd5f6e122b4ae25e5c5c469c39f3b3bae6c553edd0d3e1737ad78a15132",
+    "6096619c8eee85ace56a2cb5e8ef639dfcc5ff80f2e8b49a5fd819aae88ba12a",
+    "32e2c9687af0d37dd25475e81bb739cc1a4fae13b897f9184a8956f83835f536",
+    "009b88bfb9579e2be403ebf612d367f05bc64d0fb27a76ff46c7e08b985fb3cc",
+    "d270c458d6f0a169cfa86a4ce65cfb1f047e29b960af92c515c7e3242f8965f5",
+    "206d7f1967e62ba54c26a89db569045e2fb31b76f63b3c4d1848d7b49c4ea3cb",
+    "cbc923181eceb8481abcb3eeddb5c6d333d296a8569404539e6f91f1026a88c1",
+    "730cc499152d18f308cde1f9b70780564359aa6b3fb335c23ac6f1a0fb588c07",
     "353f011ba96875e3b58954b29b912fb63b46b3761575d1e1bd0ee6d15737c77e",
     "0249837701c74d2065cdb04731f04718a99a163a28304b2a0faa694cc4288901",
     "2011ebb731d836393ee78a0084185446d6ab8f913e56c6cc82d174d56b76c567",
@@ -176,100 +176,100 @@
     "05e45c05aca03575d27554de43c7955f870523fce173bf02159cfa43065d2907",
     "38102e0d4f1300623ea79c3d67160b582c63cdacfae353911d0132564a7c6de0",
     "7fbeb4eb23399cc4d5eee1f2b6442ea7c0a048688cd52226fe08d0df1af07ccd",
-    "650748dfa6e5e8728e65cd5e775be26d2ef81a8cc9215e10920cc34f77d1120d",
-    "c60fabb373acb84fcc13fbc03a72bd85c76473a5579cf41b716291bfa5920389",
-    "3f84061fa703a742a228c189c4fe6b8f2480b0107ecc7210d57eebdb1794fca1",
-    "bfa8bb9127605b82a68f92e6a849ecd78c7c5f1f7f4f3d176c1d6ffd69cf67d4",
-    "13e04bd4c82eb7d7f30bcfdf5fe8881db70c828505d3f9f6bdc192aa40128578",
-    "da97a4f8f831f6fd75d906a6327e06a6693f9a90ad89fd0d640b39a051c207b1",
-    "3449c8ea0104e43fc446c7c87dd7e8e067fab8163d1f27843e4375d1001acab1",
-    "a0bf2ba7525fb6b6fe33cb685f881798852f7f418eae7305e57567e1fa8f6e03",
-    "dd19aee23645cadc4bba97be53ece7f70a9e8dfd1884ff9ef9445cb4762652e2",
-    "62d313a525261f45270318dc7388badeec77ed828b6a2237a01d4ea6f833a5cb",
-    "e136d56eb1902070bf6b07e6e6c1f5c99f40e80b68c24b099786e4d18be59dc3",
-    "ac42a6f7c5c4c90d8077ceeaf9ffcc4b5c1146df4b7ede68df0c218a5162f9c7",
-    "b36e00de4c53e8cff912fe001209229cd7bde8fb5c7b4915d7c1d13b26f0e83f",
-    "7cee4888f763dfacbd824919e795d202dccf0e223ed8d3c7148076f2e5bc62ba",
-    "73607db4b466c31a0ec5ba2bef4b7c88a1d7a9c31c151e6523d5b929a3706a95",
-    "f507a000b4710f7de3ab511bd19f8aba230c2a5a00aa5b210f83bdac9a9264ed",
-    "8b1b0ab3f17d9de21d9261999a1d2454ca5bd64346c946928fe387582941e63a",
-    "1f59f521f558110f5c53afe85a7bbe85cdcdbd5c9c9ea4bffe8f2f62867a7601",
-    "27e2636b5e0c956369d46aa6cc1b52d21ef1bd02f61a2ca1747246d6bceefe83",
-    "482680da4826cd6d27ffc57fa0db2f0ec1167214a96beb53ef420361406a4ae4",
-    "06ddd9a8fa2f6358125d1359f5568c12cc224a9bf53234c5c2f00b147395cf14",
-    "92146cb89c721d8433798b2de8a4bb7c932437f1048337dbfa40d77631657cac",
-    "14ef4f1637fe69da3916a1e9b782c0a8a40e3225c786b1b30aa3799a656495f7",
-    "d47366f679205f34bbf2c6270004b578c44e9565139d07e4dd857d901769d125",
-    "0afb252400cda793fa65cdc68511ad72c774abf3c90a274ec1a78aab9774cb78",
-    "5e05962e4d958b303a84fc18fb7c031b61fb9d260b1c87d7938bf4f80454ae72",
-    "c3c920081103123096d39dbf701c3eea529a448f1bc8de86dbec32f2c81b3740",
-    "9d59f6df5cf285d73ed9341d7da2d6b30fa0c28a7b8bb2f5e10c9ce0c934100c",
-    "fc4dd0fc78483b2d41eb9a1af0a243a25614e51296024b22aa5d267bc4cd3ef2",
-    "47227d891331f8120ba98850b1441f47192321ce5cb42f50086bb1baea046b44",
-    "bf85522697b1eee2587b305a04226e3fc0215d9b1b3219cdd839d46a842e7835",
-    "853a88c5c6a851e235c88462c4125f4605501e6150f79e6f1a7c9d53b3cec536",
-    "58cd436e860862e7cc44679ce495cd8b5154916e45106c022f219b3a29fcef14",
-    "2bc7a8500c43542ceb52852c3765be496bf7b237143eafe8a38cece900850e9e",
-    "fb26cf0d0809fc40da80c70be4394d9e4743a448cc6d99f37d134dc846ae4dcd",
-    "2bb93f9186f4e922c41a976d5ef4f420b7292f7f9b60387b1d5730a97ef0181e",
-    "f41d20cff6224f096de8f0576100f65b772a5035a4e07ec68489ca1e2739e91b",
-    "d142a336993195c41446970b58408b8db07399bd1bced7a23dfe033b9843caab",
-    "dbb7b52de7c5944731e966369925f902e419ef8316b9151889f1b46419501c82",
-    "707d5147c710e24da587d86948d0d78150212f2ff1b2aea57855a14fd16bf7c3",
-    "8420c60ef5a0b691323c7f6d2e3160e5b93ab9a67f7ca46d9e2996f11467a3b6",
-    "adc20c85a825e9c94eecc2f7be83bc0a097b619f2e74fa2d4a9b45c3d1d57266",
-    "58fe2e48b27d242f11c8d3c3540ace39925d957baa3b87773fd591d547b8037a",
-    "0906c5eb1e4706f0752cd6e685aa7d02dd55151d2d59918ddaedfdc64de31fef",
-    "a40e8023d3ccbe30db9d83d81c8d0e6342f4600ec3bb36b0ee023d738ef1c843",
-    "b0018e8cded14d9d1aef642d9bb17bbe1595945630cba88382746ae07d6f4630",
-    "e2cacc9a3bad5c7735dacd03acf5a8fdbd9953b3921ca5fe255721ad532284e9",
-    "16ef01e28e7aeb287a842d23678f6936a65001bff67e4803a90d94ae8ed1865f",
-    "703c5418c27ec04abee951a2212f5ca713bda14b84a6c0f9de23d2aec0523b00",
-    "bc4e7269abf1b7635f7a98b0fee9e8fa39aa5d34f28d8f005d97e4fe0b3c0985",
-    "916fe8ec6ecf196e87ecdc69dc3e9be62a7d50ed1cf5e9375ca3fd28606628c7",
-    "341692a25f97b2859a1238367a6294113fd037d803e7674014efa5ad4e772a33",
-    "b20b3ffb442d6f0bea2ea6e74d4521ecb33fe08a8f097253e90e27a31737a664",
-    "60b862d6485a758f36d03fd18b3ee8068c578ac9a106a1ee1548a400a840829d",
-    "4150d8b2408b7c6e4f924a9b97accdce0dcebbae9cfa1e3a6decae8d916cfcf7",
-    "eed8bda2eb428e56f579815268f433dd0188d6d95e72cd885f7ea057a4b2eb17",
-    "e595ff2c1e83f7b42325f1204dd4f85d622dcbdc63bbff14fd52d06ef29b735b",
-    "1bbcd344c661d481b1eeefd5c915a025e165a0344fd44ba757c63dec34f9f48b",
-    "6693a70354ee02064fb4a50e904359013c81856032b56a522092806c1b71a987",
-    "3321c7e28d051a1884c1eaa6d9b42d51a12cebaf154089107ee8880cf34791c6",
-    "f1b58db38df641789b7f7d9027f9f96132a6206d99ccb44ad5cefffe6595988a",
-    "d82e3f53ce9e90f77032e0710e807d3b5265395fe5611f36eb8a130c766d9046",
-    "a0662490ab6d8631b033ed12f6ade66ed1e46c7de9df3c092a202e3b36fe6757",
-    "58a8b3dec39956cc670a41a5212819423f4a5c2bd8ec13b3d8093d3cb7bf4d37",
-    "4524890b623ae2477d847f8bd747178a4c1b184a94038030794da979a76da434",
-    "30bbccf19b66b76dc0b08203cd748cc831f0828544462d25be734e8007bc3da6",
-    "a19985b3fa3b87ba34d53c12f316392f11332bc3c8a06f9376731e936bf2636c",
-    "0ff8503bfcbf019b07b68db54f0eb7c03a6a3c3f82b55334eda8046e96ddb336",
-    "49e58bd37c7fc96000aa5e82876526c1b8d8788cde62e9899450347cf9929410",
-    "757cb2cc58ada684cf2a34f3fbd38b630856c63764e378bbf9982a2dd64e27d9",
-    "454e9c393cc56a1baeb7c5fc6af9e8e4897b6a31e924cd8be91d13455a4dbcd3",
-    "1371cfd043688ac1142d51d5068e4ef5eebe3b69c71b0253364c0962ad9d31c7",
-    "f720ac0bb440337388226a2f3f7b421acd33feb670614c238dc352577bfc3483",
-    "e3174b29a866d3b541602bead79ca7d576659fa7020cbf6eed0d06e21715124a",
-    "bebc801d51416f763a1c33a77f62b800520296633da50f9886c177fc809bf680",
-    "29a0157c991ca4193c24e41853ffd81f5a9956a4047e876b6b089a0acc5e94f0",
-    "0bc9efb7c66f71c239e5d0bc7e75201e39c79dd927c8162fc0f33a6a3fe0f7ca",
-    "da36f5dac5df681ecdcb4f203518500bb326bea16e0702ada8d569b3b0c460e3",
-    "59cb41c7792a01272c12fdcceb988e4766fbcf820c359c0916692544ed91f0af",
-    "d41b06e209e73be984c9e21817c67456f802e76fc09a056e8303389bfedf969c",
-    "25e3ea4df59a85fb52d24e70c1823970cad943a78579787faf7178e882e4eb65",
-    "2977b93dc36b2bf04cdf66c49c904063d5a848b434607a0535c52dd0c30db10b",
-    "11f152caebea6647761c36e1244509f513e5398415cbffd6127e976f40821b0e",
-    "33db5b446332da992378bf579018da9e88f3618e06170ad003eba8d54c129723",
-    "76fc208048a749d3872240751fad8f9f238a1186523de3477ff686bc0c226967",
-    "73e20b13f40a75236428f7f4f6c408fff38eb3e0896dc25cd23daafa0c8dddd0",
-    "bdc6ecf651428e4bf23eba4455aa8359cab49d0c6c08bebbd9d722b74466bb5f",
-    "e67b50a874a1d06174c49f37ddf1ac96c28eabb24e920d3a23165b6a9f013cd6",
-    "6bcbbe01e3e760fc19a84b354b96ccf0532f6630d48dda960cdada09920e16cc",
-    "29a0cf29f37cbed3b5852dd60ed24e6d7935a5e811a7bd818c0561abf7bb2c39",
-    "2c4911dc14ce2f6083c550289830cb502dbb4ec2befe821002f2dcf2b7392608",
-    "fb89c71ef8046b3d6b9ea7acc0894565ebaeead169503c58a31a77f6b1307310",
-    "6467b9d55ef9f5b0b4100d4139c90006a6925e3b617f486ae5922c69bbec6fa9",
-    "e65150a84774c95f1129ed000b3f8d8e6c341bad325e1160d1da63cb155ec4b1",
+    "83f9df484de10a650eb777b8fb0ee0faa2805a637b12a9e8ff9bcd313043f284",
+    "5759b4197989abad1cf8d04a61614439f4fb39fd36aeef831136b991770b679d",
+    "ad7520abebff7d7f3f703d007c1d69e5885fdd4c12249d5de1d1874c6962a102",
+    "ae97a1708c7944243646a8698aba56fdf09133b9e423304fe9e79529e2fc614d",
+    "55d8b22ff067d32fb66e2f460fe562057f01fb74dde5924ffaa00b398fc14834",
+    "36e294ec2a2731a46b53a6bc30b6abe23cc1718deb27271a7584bfd4652d71a3",
+    "d0eeb54e6b4cfcf4325eb1c98d7cbce7c35b07eb16d0df4d80397f2960d3e27d",
+    "c0c91976a4b5f2f86a8ac728747edac4c28bd8de81df124f394a4dda30740f36",
+    "37e83ae506b9f36923adc3f89509e1d0ce2ec97299e7ea294d0ee37d4e4fb3f9",
+    "25faa1449d504e76c80ff1d43afa67f65f961d878f34081a6fd5941643f7384d",
+    "6b30133e26959f90a6ad33e810cfb61a7d0778ed80b148e8b1b24a7634429fc2",
+    "fab435d9944647ad503ece034ca049f63a301645c560831e096c12115beedce7",
+    "fb63b642ec5be7c4cca355886b5d432b2fb9b612201b0d836da0ff2e7d329ebe",
+    "2c4d091a678020ca80527d920aeb026127ed08f18df299b8d7ae4bea288af3a8",
+    "c879cf5cf3ce49f9661861c2dd4a773835b4554106c12d6ad83622d0e717977e",
+    "51c5ab7aab0faf8d0101009bb32586d40750d3de5f7d9e1da0cf0fbf78cdf1fa",
+    "01564512fd7a348fa24c18fa01d46bdccd91cb8c678cd6d1547450f5e97bc09c",
+    "923ea89efe0e71c4d16861e996b1b5a3fb8941ee2b7a709b7a98df4ae94b1a74",
+    "82303227b41ab04dadaa56a55e21857b3837912af3d76e8c982b0f3b1e5eb9ab",
+    "83da558492e270ed4e1fd583caa6b6e9dca2dbc1c7fcf9ea59341115de581a7f",
+    "bad2a63b656e58f647869ac82a304570f92f5b41233ffdd4576a06d515c9d5e5",
+    "e35707dca290e2fa4537cc0d6a0d35751111b5460b102d701246456afc5ffbde",
+    "503676bb6c41530ae5d2d2d737ca5fbdb379565a762700bb3b83617df7aef50d",
+    "95eff5d66b28f1b5f50f99f7dcd785f7d824e35ef4fdc81072674d3d97de55d7",
+    "7d71b63dafefd049d4e6175fdec808ca1d4e1c48d5bcfdbc5f40ead3f4bf72fe",
+    "f005a529c6c69f9250d57efba824908faec445c8c717693672481611b7889df3",
+    "d2862b2be9d724174c1b011f42e8408106e8a3d9621792a1e5c1febb9d0bccd7",
+    "88a7011cc5a358510db64af229d0b8bb6d962751064a3c2ba1e33cada6887bd3",
+    "f4ebbde01963059dbbdba7a28c596682ce615496897c4852aba7b740678c5b63",
+    "753c889309c0131d4c22b35fbeb915de120da19283433d92888bd708a66c47e6",
+    "9dbf20dec0d694e5e73dff099f03b2570b8728d49ef0e075aee9c550e3d48c22",
+    "89491ed4042e2d4f3b0c7c6a9f25e989989ddd5d64bd4d148e6371813ae7c932",
+    "e23dc4c59d7a30f17ca313380d410fe942d923bfd77da4729bf9a9999647dd27",
+    "1024edb610e7ef9b284244056c56559f98d8cd38dc544715e8eed4b4ec15cf50",
+    "f1c74f6ef311eebdcb2529ce4ebddfe8744cdb17f1c12f2fef6ef3def611591c",
+    "3ca04bedebcae46b280018c68581b56380cdf4a149e86201ba18221cb74f69d6",
+    "21ff2255d919a5029bb5c9d445411354467ced2645551ae0c6110943c199b12c",
+    "eff78e8772f1bef792ff5ea8064f4e72d2168d70ee09187aca25026dfee6cef3",
+    "b892086f9107dff4e1cf26f0f40564dce88d8e00d8258dc83a9568dd6390931b",
+    "d83f7a51130a4a20e71e4e5692fd5b830276fd980ef7db5a582e88fbac9a9aa6",
+    "d92616b1353130f19b99fdcb5bf2ef995e70d9036e98bdfc43d260ae66890347",
+    "2e5222a74cf668362f29dc35044eb18490d802a0fffb22c0e91c229c7f027f5a",
+    "f5e8f1ff6f6ccb714a24c5b6dfe17841bc3c05b00b004c91724034254892ff59",
+    "dc5173496b9a01c4684183165b49a37c9405afe0cd7b2620fba4ee10bb9038ba",
+    "5663d8851d3bf180bffb5958546f7af38c11a66bf52b0a4a8575ecbbc653256c",
+    "ff3e112fc8b0fb7ea14079e6b3fe24fb36874599a94db653bcf9d7af6262edf5",
+    "2e1e17a24df799941f9481397b07a6dfc41cb38e77d103126eacef1c6b774ebc",
+    "6a4a03014df0c4d02c918fdb4b2afd5ec4559566aba26f81c793fd02788e5c42",
+    "e07218ca8ea151f775349c4ea15a0266c1c97ead39eb9fd29110c67c4c35f9d0",
+    "59f466076bcdfe98d9220190649c4765df658982de879e3a7c6b12cebc848f28",
+    "01577b751d192eecc7bc799da166a5d666a54acc5171924015a179ace0fe56ad",
+    "081b68c0f1b2a68585a3b7b1c7ed0436634989b11b598796b45706d368ef020a",
+    "56703c331f18e6dbc7fd024a4c19f24a936df630eafbdca314448a960349db19",
+    "6ea9bef1d89874c3b03c0be091d02faa8746d0dc25d26ee774fe487b8454132f",
+    "b3693b5a42505b2112bbfed9e630b95cc44bfc777ca3b3c6a331573c04c31139",
+    "2348447ffb0c0842c2f6cc9ef883d50c6ef511fcf6f545059a43d2f7913e40c1",
+    "0e3013aa6938ed09c01df5e358da1588ab732742d812f5fcf60b623b11008e97",
+    "6cbddfb342788529389e21ee19c367389a3be225308fbc24a7c797cdb8b4205e",
+    "1eee9a3e0f25cbc8f155723aee952d6ce53eb32e76ebba07a528d157514df724",
+    "10af0316e0e278abb903f1d24b9de9738da98a1c79e2b79928ae6eadeb025665",
+    "268a9ac23635ee4a1d3aca385f0f5cf542cbe29c154ba82d7cc962c56cbc7844",
+    "d30bed2f2ce900addde3e402b97e2cd75e605604eec27f485778a74f276c304a",
+    "3328f9adf5e701b1346e3ff29f578a596514591e9f2adda01a5662617bedab4b",
+    "5182314ace80b77d29e88b45bcb7e93079cb5e047aae08e162560a19a00dd491",
+    "03cf4da54986c078436fc3f17d487b11d6c7ad13bad69ad72071746f8778d35a",
+    "2dac5fc9fa4fa5eb16ffa472fdf9a3afebc590f87b53e39f9f97e6ef26825bbc",
+    "fa2035ed00835518cc8d3f34b603046c4675cd72f8d90fb266ac04438f4df0e8",
+    "e679094c4a819600606a53954752dad31fcf299f0a2aa813e1cf13882fdb6bf2",
+    "ca39c46b0c8585e683559b43d95961ddc656c70ed8714543189f35d27cf7fffe",
+    "fc81b5de4016c5e9fe05fa34f295deeb821fde628d1af419ef9b4a4cb9c7f380",
+    "de7eb5994c6a5017f6a34cc20a2d57ff02448f9bdaa95741234fde1dd7a94eec",
+    "b3a27c1430e065c950944902baf9bb667e15fdf5c45ad71802bcf8b4716888f7",
+    "60061dabbe58a4a8288b7877ea684dce846d44039f2ffbd291691bf6b1ea717e",
+    "e18f390b9131140afa3591d579b56a93d1eeecd47d3653389fc34cf5865bf5c1",
+    "450c5ecf16b27149f8bf8c41543d4fb8362225195730026ca99344ef51a5fc11",
+    "8a2590279eaa4c15ec08b05f6b44c8cd2e28e4255188cbebe46c5f361e040e49",
+    "c3b620f44ab8489bed0b18c4de06dd793e3423708dc15a446829193a4737b735",
+    "33c85c0ce1236f6d47ad3c6f2576abbfe6f1f72c1988ae016f343f4e78715077",
+    "bbde0af6ad6eb32760f4affca8f093a7458591ad509014705ff7c13c4a0729eb",
+    "b7881a4ef7ffd778f5e0d5dd200c5f85df1ee7c7389eb9d29207471552bb378f",
+    "f378295036e0916e03495a4879ab90a42c5a2578426fd16eb99c6ce0be43103a",
+    "1493b74dc92514431318d5c33419c3e694808157c59be0b911d791e2d048f816",
+    "212fbf8059508d36cf74a599905c151df9e24721c5020f462e7c1f75c9d8f0fd",
+    "0f348a5050bf68a9db93cf1b687d70028bc786a515a42feda8d681de04be9f1f",
+    "3d0740b3eb4907dd58b5eb137df1de34ff3e2a80dd47c7a8e006f722aaf841fe",
+    "94c6335c8e38dfc9698211b0a97c5419a596ee350c4df33526510c89480dfcb5",
+    "987c496caf4cfaf47a4af81c87e7b9247cb6ffc261d928b8cd4f3f198b189cdb",
+    "279615639810f06dade09fbd87a4a80d6b796073470cde11ccf91d633e667261",
+    "0e13bc3a1b0a76bef063af16cf4a8526fa0b2f71969db9ea229d62a97d867108",
+    "c0e9030b9232899de57d440cdf4fda7e48bacb2cf3f83717eea6b092d60ad23d",
+    "adfd37ae00ca0e56ae032c7e1e91bd77f7867f24ca02698311e01a45aca63e4f",
+    "2ef13f214043dae0c0b54016775a478600e43b5757ad0c6eaa68a4cd06f12abe",
+    "62ba8879df92eba6e9a73bb97191978c24223ec00e920cf612a0d4604d05e399",
+    "c054cb15e175ec7ae599d52f15f98b45088b15925ddf558ed61c6cfcac331eb7",
     "de63e52b5ad674ff2ffe0d424b8d661cfb9342a0204593687fb269c3118bd8c8",
     "1b587f02869fd6212f081e430434a607056007351d5b10f886bc958bb1e1b6d3",
     "cc946551876e9bc050d2c095d55c5861e51dc6d5d33b4b3426edb9ac32ecab23",
@@ -277,20 +277,20 @@
     "32ac866e7db9ded3df03d991bd34b82cd06d7ff6723f1e56a2892c29c9f823d1",
     "34be89eeef9fdd9419449e675df77b5f3a1b90f5ee9313f612634263dbb4f107",
     "1a03e6af60c3e65e7d602fa3645fd0c0c8d9d17a051ca0632895aa6ca926ab40",
-    "70b886444fb2fd59bf4984d84798744aaad52f9df9603e152c6f2108d11cc974",
-    "198e407c7d2d45802b9ce04bdab3b43a45f71b402a7d5640a53dabe62486c4ab",
-    "dc61262b833193d4007eb66bfd45ffe09a52230bd43433dbd934f18e57dcc3bf",
-    "7f1171e0bf95b431c0c0e4997c89b767d107186574d3b6911a7b0a94dbd678d0",
-    "3c970c315c5f91c59c95aa24984e16105520c182c85e217bea594d6051848ead",
-    "7ee18407f13fec0651c9e0f2f28a9e41c11ffb7219c561008e46125432ec01a7",
-    "60f858a7c1384ca2bc9052c749ae0a183d55f02c1d37816a95d3fb3b6365a5f9",
-    "192d7af716cee94c4b591ea5358d76fe9265ca6afd0f1913d38538c2cc48b8c9",
-    "d5782b602bbb2b633eebe45d9bac5f0be9339fd8d5829b7ce41dc55f6897a8e0",
-    "955a1f89516d4d97e83fd65216691a3e0d19bba458968dae9c618c2e27bb0d37",
-    "7ea844d7856d2ee89f08cf961503c7a75aa10f74c6c85ed2f0ba9113cfffacdc",
-    "83f524e35382e198038670d1fb12ad91226a75fd86bc858f67d15a2d6022080d",
-    "636bed55907b0d002c8c96f807f4548c7e5760b2b180418bd2857acd7807f355",
-    "146c50ffc7fc8f4bb7fc6b430ee811aa97b7e6cdee713a6f58b4dfc82d6b3c85",
+    "dbc2ba98cbdb50aa94d27d8425fa9c2f466cdbd77020d5a787d1fc32cee2e0ff",
+    "e94479ba367e771054af07888ef2ccb025aa252060db93ba6a93cee2ef1e53e8",
+    "0090176073d9507d5cc1eaa7eff1367ab3cc7199baf8075ad5bc4698b51ee57d",
+    "f058856b06d69f54311cebd2c5afcfb02b880652f13f6c6b49a99b0b273e66a0",
+    "3378816ce890b6551fcd37cda79ded5298d5ca2f90bc3b4eef1ea42ba197bb6a",
+    "63b45a44f01defdef5d65d8603096ee328800c03557b59bd51315b00832f4ced",
+    "3c3d7bc96d8c4c934f6c00c19364655dc33ac2242b6ed68676caab8db577cbed",
+    "ac52a43a70836836e8347defdc81610a9b6d0aa2e27a111ab5934d7a1f422f41",
+    "4988a4fbd5e85c204743a718f5c3108663c5441570c9f0dbe656111a36516472",
+    "26727bcd7237556b7d95075373d04dd2c37844aa29ede73100d6d6f9f401512f",
+    "b393c03f22b612f1c8fa8f103852a7d42409e0c1d65cfa6b03d311913eab21a2",
+    "fcbd2d596dc9617512aefe0d163b28de02ece90afd724d904123fc00e00fbe41",
+    "a49070b99d92efc1e5c3b4392cb943fa8af092c8fa15bf241deb950cbe85211d",
+    "86e080ad230d19f2d422e645383fcc3a81b678d9670cb93ad5c5fd210c2b6b40",
     "af746de6b30f24566ab5b2e30a076d0a0962858b405392943c5b2b9739c2308e",
     "725ed39db5e77b730e8748a728a05d2d099b579d72b7d26445295c2332622519",
     "0414bf5ad05343c7277d9e0d1d29c5f1eb2963fed92683b05b364316feb1f7da",
@@ -391,17 +391,17 @@
     "529f72c6354fe878a567cce16a071a0e140e80b423b1b58df417ff6073fbe423",
     "039d737f2d6128aefbe4084fa8634cf88add49ea71cbc174ceda066d43f78ded",
     "f17a8e7a13d1006c08f7ff162738c1895bd859f7c4d683d0b069f46985dcba46",
-    "5173f77b798ba1be2da48539a0695ce2ae3807d4ad07755c5caca9156a79ccf2",
-    "e052505176a6b61345f848b805f58b7ab97c10a01b6e3dc87ff5cbd180a8e13f",
-    "550b3cf9c240865006125818ea817481a5b502b7164b70beb5492a394db7bac5",
-    "f3c72d67b333d344a5e53830502699bfef61f85d69df524ce14e28971bc07c90",
-    "e05d58deae1bc362be185abfab4fee6433d9463cc411b8e6ac9fcbfbadba7632",
-    "22131d7a4dde59b56b31451bc1ca6e20168b61796741263a892df14b2eaf05d1",
-    "0bceea6f36ac5c5f10368e303158b6cf012039e23152618d91e38407eeb1458f",
-    "f71918e386da0d44af7c03172c6532fc64774266f91e6b17591535753cee15df",
-    "a74c5740d4ad28596f96bca50d5b8d399cd43f56e14330714a10941550df6c67",
-    "fb7fa95bb227df88a90592ec90958da430847210efcd406f1ff9986505ec3f98",
-    "7fd1b81681d5d47a44b3acd6eabec87f2e9450b4a5a61d3ac4419d59c98d0440",
+    "0256f5a98b5ddf295b00ddb82b4ad0444b4f050a851d755e524b22fe36df2aa0",
+    "c0de842eccd0c4d7872a272d5392711d6ee27556c4023151124457635838b900",
+    "933de5a4a91fc98cf68e1f7692398df671ca4af4d54a380fa390862c269682f6",
+    "ee31806f5819d8749b6a92aba197ca8b2a447045631f757a13abeb09539f4c54",
+    "6753b830d4e7b63df6caf9872d90680aab8899dccb7f52ca62faa8cf822cf89b",
+    "d6145b502be3771685c7f741d12949fdb4cd1862d8b44635c8b7d43f116320df",
+    "182872c93e8c729a930c8b52557920a5940b2ae8c6e7d4072aac2b43d89919e4",
+    "191877a798633868930712625a31ba4245687ee6ddb117901a94efa2afaa9251",
+    "640eb61e402a5d3ef788b5d1de9e09391417656c20bd8d4506985c8f078dc3df",
+    "61bcc60274f0103fbfbc0d25d9d79c9490eb2a44fef126f77a00eed7a43d753a",
+    "5639e3bbe895023f783d78cdf5994b72ef3bf3335a32a2bf9383ba56c6ec25a7",
     "2c96b7d98653292752f6a774958a845ec2b1d033a79643c216fbcbd5c6b1b8f6",
     "a2eeedd4c9f587a7b95600945ae5203945b8e98a4936aac451f3c4a0308c33eb",
     "d624fd708f1ffaf9eb4f1dd36a469e09661c885b7865af9a71ca3545b27a8ffc",
@@ -442,7 +442,7 @@
     "https://groww.in/mutual-funds/mirae-asset-large-cap-fund-direct-growth": "aebb8ad0972713cee4f3e1709ad2c1a8fa51a0fbc900b410807d76848b30bdaf",
     "https://groww.in/mutual-funds/mirae-asset-large-midcap-fund-direct-growth": "59ffd8b4bc50e89dbd561ada378190981def80965b8c02180438e17c55329253",
     "https://groww.in/mutual-funds/mirae-asset-midcap-fund-direct-growth": "2e80688aecbd40ac1cff82340c66c5ac9fe5cb41f99186179e2a6a19110c6320",
-    "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
     "https://groww.in/mutual-funds/mirae-asset-multicap-fund-direct-growth": "bc54f72bfa2294e1379753e1f5337b4b932d5c78f55bb70ef4aa559b0a392c81",
     "https://groww.in/mutual-funds/mirae-asset-flexi-cap-fund-direct-growth": "3cf2e72934fc1d2480e56c1d753ca717a8b942b54fab37824fcf3fbd0dbd0f34",
     "https://groww.in/mutual-funds/mirae-asset-elss-tax-saver-fund-direct-growth": "830c0db25fce109122c8e497ef7253aa1c1b03801d19dccf72dfd2c0bb965ca8",
@@ -452,16 +452,16 @@
     "https://groww.in/mutual-funds/mirae-asset-great-consumer-fund-direct-growth": "fa92dcac47af0eeb3dda6363b1ce1f38e0789e2abc4a3c849767d57610887364",
     "https://groww.in/mutual-funds/mirae-asset-healthcare-fund-direct-growth": "11b433d7d91ad7e775422151885605b9b342259674e1fd6ecc137eea4801d401",
     "https://groww.in/mutual-funds/mirae-asset-banking-and-financial-services-fund-direct-growth": "3fcca72759701dd191473136f6c7f1be7fa30fab2ddb6651891091d6e05ba153",
-    "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
-    "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
-    "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
-    "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
-    "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
-    "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
-    "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
+    "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
+    "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
+    "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
+    "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
+    "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
+    "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
     "https://groww.in/mutual-funds/mirae-asset-hang-seng-tech-etf-fof-direct-growth": "4abc7c650750840c3ed5292fc8abe05e42ae9d979bcd46ea687fa214dfcce265",
-    "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
-    "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
+    "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
     "https://groww.in/mutual-funds/mirae-asset-liquid-fund-direct-growth": "f900192b16ba1a5cd8ed25a691f879529b0ac45d748132808df80d3fcd4b2fb7",
     "https://groww.in/mutual-funds/mirae-asset-money-market-fund-direct-growth": "b43ce1197e4cf524f2a63167b1405c7b621446f89fb6a12f9e9e55c4c9fb5d38",
     "https://groww.in/mutual-funds/mirae-asset-short-duration-fund-direct-growth": "cc0915fc206601c6fc3d6f2f83ae5f5df6858bfbad567bab81436df319b34056",
@@ -470,7 +470,7 @@
     "https://groww.in/mutual-funds/mirae-asset-dynamic-bond-fund-direct-growth": "8ac2f57f85de6fef559f6d2be7f9628768c62cf25360288047dfe1908aea08c8",
     "https://groww.in/mutual-funds/mirae-asset-corporate-bond-fund-direct-growth": "189bb8f32e649e1f59accad43f3e2bf45554b32b0bd8ef0f8251f779124bd5e7",
     "https://groww.in/mutual-funds/mirae-asset-banking-and-psu-fund-direct-growth": "ac83e5ce7f989989746d440f7b29fe1da588ed9a4ecf2bc0809ee1f26b8ebce2",
-    "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
     "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-gilt-index-april-2033-index-fund-direct-growth": "3441073b85bea1dcc10f0ac14173c68e738381ac78ad9263ae871e1309fbeebe",
     "https://groww.in/mutual-funds/mirae-asset-nifty-sdl-jun-2027-index-fund-direct-growth": "2ab5894f5814ef869f231e41e933474f12455c663656cf0e86c96946804e01b3",
     "https://groww.in/mutual-funds/mirae-asset-nifty-sdl-june-2028-index-fund-direct-growth": "d679423e95c5bc0304cb3b90ed351c1db2537b708186532891461260fd8d6463",
@@ -621,52 +621,52 @@
       "doc_hash": "2e80688aecbd40ac1cff82340c66c5ac9fe5cb41f99186179e2a6a19110c6320",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-midcap-fund-direct-growth"
     },
-    "31ee605c46ed549f5d41a5c6a5c014e647ab769886fd9648dfff7ccd1ebdc121": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "7d989b93498406d780e1a17bb69156a63e303daab1beb1b20d422af78361237e": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "5515f05dea9ce2ff904d84ce1c943dd56d1cefc6a8adb59d41f2f62a2fefad6f": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "8067121f9a069b4070eb9bb56d80f8d997cddff76602d07a9ec0fa810ae9b52f": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "2b84e78715ea66253784ebe3c7e21284d1b0cee47ed808d639772f5f439f4114": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "ccee2293bf8fc07b11025ecab65edca2d1be1cd64dc7bfa2506edae3cfe63bc4": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "8a9ad0cbeacdbd2a27538b7f59b62073e534681ab4a19922bc30fafc58a132c3": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "afcd012b054a886247c520bd66481fc20047453c708ba6c2895b97ec9423bdb0": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "d6e42b10e50bc343ccc5ecaec11b39e0d307e10e96084cd0fc80c87cfbb4e786": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "9c419cd5f6e122b4ae25e5c5c469c39f3b3bae6c553edd0d3e1737ad78a15132": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "f92ed423ed46b6971e1792bddb7f87797b47218793ddd60658235c35e219b00f": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "6096619c8eee85ace56a2cb5e8ef639dfcc5ff80f2e8b49a5fd819aae88ba12a": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "ef10a4b8684402316ec97493242ea3ab1867563d3781256088f5e17936107e50": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "32e2c9687af0d37dd25475e81bb739cc1a4fae13b897f9184a8956f83835f536": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "55cec5abb6671f2c2e358f6712840c919a60258338612d5a5c411df5e91ac94f": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "009b88bfb9579e2be403ebf612d367f05bc64d0fb27a76ff46c7e08b985fb3cc": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "c8382cabf3d3696d2d2a44d6071d3810265afaa7dacb7271d94c457fddb4b32f": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "d270c458d6f0a169cfa86a4ce65cfb1f047e29b960af92c515c7e3242f8965f5": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "3803bb8523d057d45af0926e9a162789f01082c8c0c5a50d403d9d547f0a3e7d": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "206d7f1967e62ba54c26a89db569045e2fb31b76f63b3c4d1848d7b49c4ea3cb": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "3656ba0cd7ebe2ef2b3978656e2a316b041a21e85e2590ac8cd617e919105c5e": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "cbc923181eceb8481abcb3eeddb5c6d333d296a8569404539e6f91f1026a88c1": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
-    "2419b1b321d12fba2357c62892156b0282df6f3e0dd851c1b6e7ca86b4354d2a": {
-      "doc_hash": "dfb40c7f771a43a82ba1a43426a33daec522902fbf096729cc944ca09792e583",
+    "730cc499152d18f308cde1f9b70780564359aa6b3fb335c23ac6f1a0fb588c07": {
+      "doc_hash": "c7042362942027ecf24fae980f154dae44a67a390dabb80e0a7bcf179b0fdac3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth"
     },
     "353f011ba96875e3b58954b29b912fb63b46b3761575d1e1bd0ee6d15737c77e": {
@@ -1129,380 +1129,380 @@
       "doc_hash": "3fcca72759701dd191473136f6c7f1be7fa30fab2ddb6651891091d6e05ba153",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-banking-and-financial-services-fund-direct-growth"
     },
-    "650748dfa6e5e8728e65cd5e775be26d2ef81a8cc9215e10920cc34f77d1120d": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "83f9df484de10a650eb777b8fb0ee0faa2805a637b12a9e8ff9bcd313043f284": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "c60fabb373acb84fcc13fbc03a72bd85c76473a5579cf41b716291bfa5920389": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "5759b4197989abad1cf8d04a61614439f4fb39fd36aeef831136b991770b679d": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "3f84061fa703a742a228c189c4fe6b8f2480b0107ecc7210d57eebdb1794fca1": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "ad7520abebff7d7f3f703d007c1d69e5885fdd4c12249d5de1d1874c6962a102": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "bfa8bb9127605b82a68f92e6a849ecd78c7c5f1f7f4f3d176c1d6ffd69cf67d4": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "ae97a1708c7944243646a8698aba56fdf09133b9e423304fe9e79529e2fc614d": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "13e04bd4c82eb7d7f30bcfdf5fe8881db70c828505d3f9f6bdc192aa40128578": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "55d8b22ff067d32fb66e2f460fe562057f01fb74dde5924ffaa00b398fc14834": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "da97a4f8f831f6fd75d906a6327e06a6693f9a90ad89fd0d640b39a051c207b1": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "36e294ec2a2731a46b53a6bc30b6abe23cc1718deb27271a7584bfd4652d71a3": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "3449c8ea0104e43fc446c7c87dd7e8e067fab8163d1f27843e4375d1001acab1": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "d0eeb54e6b4cfcf4325eb1c98d7cbce7c35b07eb16d0df4d80397f2960d3e27d": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "a0bf2ba7525fb6b6fe33cb685f881798852f7f418eae7305e57567e1fa8f6e03": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "c0c91976a4b5f2f86a8ac728747edac4c28bd8de81df124f394a4dda30740f36": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "dd19aee23645cadc4bba97be53ece7f70a9e8dfd1884ff9ef9445cb4762652e2": {
-      "doc_hash": "d66d5ef61565425784f32f86be5d73550d39ed581226e9117e76ca15f9cba7b3",
+    "37e83ae506b9f36923adc3f89509e1d0ce2ec97299e7ea294d0ee37d4e4fb3f9": {
+      "doc_hash": "a36c47bcc9c2ad2b1e4075642296119c064f4c16df521456da0ae4eafe129e2e",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-infrastructure-fund-direct-growth"
     },
-    "62d313a525261f45270318dc7388badeec77ed828b6a2237a01d4ea6f833a5cb": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "25faa1449d504e76c80ff1d43afa67f65f961d878f34081a6fd5941643f7384d": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "e136d56eb1902070bf6b07e6e6c1f5c99f40e80b68c24b099786e4d18be59dc3": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "6b30133e26959f90a6ad33e810cfb61a7d0778ed80b148e8b1b24a7634429fc2": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "ac42a6f7c5c4c90d8077ceeaf9ffcc4b5c1146df4b7ede68df0c218a5162f9c7": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "fab435d9944647ad503ece034ca049f63a301645c560831e096c12115beedce7": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "b36e00de4c53e8cff912fe001209229cd7bde8fb5c7b4915d7c1d13b26f0e83f": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "fb63b642ec5be7c4cca355886b5d432b2fb9b612201b0d836da0ff2e7d329ebe": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "7cee4888f763dfacbd824919e795d202dccf0e223ed8d3c7148076f2e5bc62ba": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "2c4d091a678020ca80527d920aeb026127ed08f18df299b8d7ae4bea288af3a8": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "73607db4b466c31a0ec5ba2bef4b7c88a1d7a9c31c151e6523d5b929a3706a95": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "c879cf5cf3ce49f9661861c2dd4a773835b4554106c12d6ad83622d0e717977e": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "f507a000b4710f7de3ab511bd19f8aba230c2a5a00aa5b210f83bdac9a9264ed": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "51c5ab7aab0faf8d0101009bb32586d40750d3de5f7d9e1da0cf0fbf78cdf1fa": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "8b1b0ab3f17d9de21d9261999a1d2454ca5bd64346c946928fe387582941e63a": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "01564512fd7a348fa24c18fa01d46bdccd91cb8c678cd6d1547450f5e97bc09c": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "1f59f521f558110f5c53afe85a7bbe85cdcdbd5c9c9ea4bffe8f2f62867a7601": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "923ea89efe0e71c4d16861e996b1b5a3fb8941ee2b7a709b7a98df4ae94b1a74": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "27e2636b5e0c956369d46aa6cc1b52d21ef1bd02f61a2ca1747246d6bceefe83": {
-      "doc_hash": "f6a68e25110ac11c64ec94e287564c2895cfca197137f4cf754a9b6c382a278a",
+    "82303227b41ab04dadaa56a55e21857b3837912af3d76e8c982b0f3b1e5eb9ab": {
+      "doc_hash": "cfc1679c04d320fd45b0d0c1ae8da398be76f73f1ff121a1eca1f3f1ddaf9b5a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-50-index-fund-direct-growth"
     },
-    "482680da4826cd6d27ffc57fa0db2f0ec1167214a96beb53ef420361406a4ae4": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "83da558492e270ed4e1fd583caa6b6e9dca2dbc1c7fcf9ea59341115de581a7f": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "06ddd9a8fa2f6358125d1359f5568c12cc224a9bf53234c5c2f00b147395cf14": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "bad2a63b656e58f647869ac82a304570f92f5b41233ffdd4576a06d515c9d5e5": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "92146cb89c721d8433798b2de8a4bb7c932437f1048337dbfa40d77631657cac": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "e35707dca290e2fa4537cc0d6a0d35751111b5460b102d701246456afc5ffbde": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "14ef4f1637fe69da3916a1e9b782c0a8a40e3225c786b1b30aa3799a656495f7": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "503676bb6c41530ae5d2d2d737ca5fbdb379565a762700bb3b83617df7aef50d": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "d47366f679205f34bbf2c6270004b578c44e9565139d07e4dd857d901769d125": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "95eff5d66b28f1b5f50f99f7dcd785f7d824e35ef4fdc81072674d3d97de55d7": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "0afb252400cda793fa65cdc68511ad72c774abf3c90a274ec1a78aab9774cb78": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "7d71b63dafefd049d4e6175fdec808ca1d4e1c48d5bcfdbc5f40ead3f4bf72fe": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "5e05962e4d958b303a84fc18fb7c031b61fb9d260b1c87d7938bf4f80454ae72": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "f005a529c6c69f9250d57efba824908faec445c8c717693672481611b7889df3": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "c3c920081103123096d39dbf701c3eea529a448f1bc8de86dbec32f2c81b3740": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "d2862b2be9d724174c1b011f42e8408106e8a3d9621792a1e5c1febb9d0bccd7": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "9d59f6df5cf285d73ed9341d7da2d6b30fa0c28a7b8bb2f5e10c9ce0c934100c": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "88a7011cc5a358510db64af229d0b8bb6d962751064a3c2ba1e33cada6887bd3": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "fc4dd0fc78483b2d41eb9a1af0a243a25614e51296024b22aa5d267bc4cd3ef2": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "f4ebbde01963059dbbdba7a28c596682ce615496897c4852aba7b740678c5b63": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "47227d891331f8120ba98850b1441f47192321ce5cb42f50086bb1baea046b44": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "753c889309c0131d4c22b35fbeb915de120da19283433d92888bd708a66c47e6": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "bf85522697b1eee2587b305a04226e3fc0215d9b1b3219cdd839d46a842e7835": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "9dbf20dec0d694e5e73dff099f03b2570b8728d49ef0e075aee9c550e3d48c22": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "853a88c5c6a851e235c88462c4125f4605501e6150f79e6f1a7c9d53b3cec536": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "89491ed4042e2d4f3b0c7c6a9f25e989989ddd5d64bd4d148e6371813ae7c932": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "58cd436e860862e7cc44679ce495cd8b5154916e45106c022f219b3a29fcef14": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "e23dc4c59d7a30f17ca313380d410fe942d923bfd77da4729bf9a9999647dd27": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "2bc7a8500c43542ceb52852c3765be496bf7b237143eafe8a38cece900850e9e": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "1024edb610e7ef9b284244056c56559f98d8cd38dc544715e8eed4b4ec15cf50": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "fb26cf0d0809fc40da80c70be4394d9e4743a448cc6d99f37d134dc846ae4dcd": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "f1c74f6ef311eebdcb2529ce4ebddfe8744cdb17f1c12f2fef6ef3def611591c": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "2bb93f9186f4e922c41a976d5ef4f420b7292f7f9b60387b1d5730a97ef0181e": {
-      "doc_hash": "5c08ffe561e7338c1bad835045b8e23c85d9608a53806e8de289aa5d1b685838",
+    "3ca04bedebcae46b280018c68581b56380cdf4a149e86201ba18221cb74f69d6": {
+      "doc_hash": "3403db8d2c82adbcda985ec549a8231ff98d42a8bfa30bc0371355c68671a836",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-largemidcap-250-index-fund-direct-growth"
     },
-    "f41d20cff6224f096de8f0576100f65b772a5035a4e07ec68489ca1e2739e91b": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "21ff2255d919a5029bb5c9d445411354467ced2645551ae0c6110943c199b12c": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "d142a336993195c41446970b58408b8db07399bd1bced7a23dfe033b9843caab": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "eff78e8772f1bef792ff5ea8064f4e72d2168d70ee09187aca25026dfee6cef3": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "dbb7b52de7c5944731e966369925f902e419ef8316b9151889f1b46419501c82": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "b892086f9107dff4e1cf26f0f40564dce88d8e00d8258dc83a9568dd6390931b": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "707d5147c710e24da587d86948d0d78150212f2ff1b2aea57855a14fd16bf7c3": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "d83f7a51130a4a20e71e4e5692fd5b830276fd980ef7db5a582e88fbac9a9aa6": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "8420c60ef5a0b691323c7f6d2e3160e5b93ab9a67f7ca46d9e2996f11467a3b6": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "d92616b1353130f19b99fdcb5bf2ef995e70d9036e98bdfc43d260ae66890347": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "adc20c85a825e9c94eecc2f7be83bc0a097b619f2e74fa2d4a9b45c3d1d57266": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "2e5222a74cf668362f29dc35044eb18490d802a0fffb22c0e91c229c7f027f5a": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "58fe2e48b27d242f11c8d3c3540ace39925d957baa3b87773fd591d547b8037a": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "f5e8f1ff6f6ccb714a24c5b6dfe17841bc3c05b00b004c91724034254892ff59": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "0906c5eb1e4706f0752cd6e685aa7d02dd55151d2d59918ddaedfdc64de31fef": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "dc5173496b9a01c4684183165b49a37c9405afe0cd7b2620fba4ee10bb9038ba": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "a40e8023d3ccbe30db9d83d81c8d0e6342f4600ec3bb36b0ee023d738ef1c843": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "5663d8851d3bf180bffb5958546f7af38c11a66bf52b0a4a8575ecbbc653256c": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "b0018e8cded14d9d1aef642d9bb17bbe1595945630cba88382746ae07d6f4630": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "ff3e112fc8b0fb7ea14079e6b3fe24fb36874599a94db653bcf9d7af6262edf5": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "e2cacc9a3bad5c7735dacd03acf5a8fdbd9953b3921ca5fe255721ad532284e9": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "2e1e17a24df799941f9481397b07a6dfc41cb38e77d103126eacef1c6b774ebc": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "16ef01e28e7aeb287a842d23678f6936a65001bff67e4803a90d94ae8ed1865f": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "6a4a03014df0c4d02c918fdb4b2afd5ec4559566aba26f81c793fd02788e5c42": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "703c5418c27ec04abee951a2212f5ca713bda14b84a6c0f9de23d2aec0523b00": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "e07218ca8ea151f775349c4ea15a0266c1c97ead39eb9fd29110c67c4c35f9d0": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "bc4e7269abf1b7635f7a98b0fee9e8fa39aa5d34f28d8f005d97e4fe0b3c0985": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "59f466076bcdfe98d9220190649c4765df658982de879e3a7c6b12cebc848f28": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "916fe8ec6ecf196e87ecdc69dc3e9be62a7d50ed1cf5e9375ca3fd28606628c7": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "01577b751d192eecc7bc799da166a5d666a54acc5171924015a179ace0fe56ad": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "341692a25f97b2859a1238367a6294113fd037d803e7674014efa5ad4e772a33": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "081b68c0f1b2a68585a3b7b1c7ed0436634989b11b598796b45706d368ef020a": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "b20b3ffb442d6f0bea2ea6e74d4521ecb33fe08a8f097253e90e27a31737a664": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "56703c331f18e6dbc7fd024a4c19f24a936df630eafbdca314448a960349db19": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "60b862d6485a758f36d03fd18b3ee8068c578ac9a106a1ee1548a400a840829d": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "6ea9bef1d89874c3b03c0be091d02faa8746d0dc25d26ee774fe487b8454132f": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "4150d8b2408b7c6e4f924a9b97accdce0dcebbae9cfa1e3a6decae8d916cfcf7": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "b3693b5a42505b2112bbfed9e630b95cc44bfc777ca3b3c6a331573c04c31139": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "eed8bda2eb428e56f579815268f433dd0188d6d95e72cd885f7ea057a4b2eb17": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "2348447ffb0c0842c2f6cc9ef883d50c6ef511fcf6f545059a43d2f7913e40c1": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "e595ff2c1e83f7b42325f1204dd4f85d622dcbdc63bbff14fd52d06ef29b735b": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "0e3013aa6938ed09c01df5e358da1588ab732742d812f5fcf60b623b11008e97": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "1bbcd344c661d481b1eeefd5c915a025e165a0344fd44ba757c63dec34f9f48b": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "6cbddfb342788529389e21ee19c367389a3be225308fbc24a7c797cdb8b4205e": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "6693a70354ee02064fb4a50e904359013c81856032b56a522092806c1b71a987": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "1eee9a3e0f25cbc8f155723aee952d6ce53eb32e76ebba07a528d157514df724": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "3321c7e28d051a1884c1eaa6d9b42d51a12cebaf154089107ee8880cf34791c6": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "10af0316e0e278abb903f1d24b9de9738da98a1c79e2b79928ae6eadeb025665": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "f1b58db38df641789b7f7d9027f9f96132a6206d99ccb44ad5cefffe6595988a": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "268a9ac23635ee4a1d3aca385f0f5cf542cbe29c154ba82d7cc962c56cbc7844": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "d82e3f53ce9e90f77032e0710e807d3b5265395fe5611f36eb8a130c766d9046": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "d30bed2f2ce900addde3e402b97e2cd75e605604eec27f485778a74f276c304a": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "a0662490ab6d8631b033ed12f6ade66ed1e46c7de9df3c092a202e3b36fe6757": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "3328f9adf5e701b1346e3ff29f578a596514591e9f2adda01a5662617bedab4b": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "58a8b3dec39956cc670a41a5212819423f4a5c2bd8ec13b3d8093d3cb7bf4d37": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "5182314ace80b77d29e88b45bcb7e93079cb5e047aae08e162560a19a00dd491": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "4524890b623ae2477d847f8bd747178a4c1b184a94038030794da979a76da434": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "03cf4da54986c078436fc3f17d487b11d6c7ad13bad69ad72071746f8778d35a": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "30bbccf19b66b76dc0b08203cd748cc831f0828544462d25be734e8007bc3da6": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "2dac5fc9fa4fa5eb16ffa472fdf9a3afebc590f87b53e39f9f97e6ef26825bbc": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "a19985b3fa3b87ba34d53c12f316392f11332bc3c8a06f9376731e936bf2636c": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "fa2035ed00835518cc8d3f34b603046c4675cd72f8d90fb266ac04438f4df0e8": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "0ff8503bfcbf019b07b68db54f0eb7c03a6a3c3f82b55334eda8046e96ddb336": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "e679094c4a819600606a53954752dad31fcf299f0a2aa813e1cf13882fdb6bf2": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "49e58bd37c7fc96000aa5e82876526c1b8d8788cde62e9899450347cf9929410": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "ca39c46b0c8585e683559b43d95961ddc656c70ed8714543189f35d27cf7fffe": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "757cb2cc58ada684cf2a34f3fbd38b630856c63764e378bbf9982a2dd64e27d9": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "fc81b5de4016c5e9fe05fa34f295deeb821fde628d1af419ef9b4a4cb9c7f380": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "454e9c393cc56a1baeb7c5fc6af9e8e4897b6a31e924cd8be91d13455a4dbcd3": {
-      "doc_hash": "328956cda612e37e41d7e6bfe5cde44b2ad13abd200f43a1b51ba6283e17d2a4",
+    "de7eb5994c6a5017f6a34cc20a2d57ff02448f9bdaa95741234fde1dd7a94eec": {
+      "doc_hash": "1226b114076e3a7ad9d730b54a30839ff7ae354a12bc02c23ebd7d81864d8ab8",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-total-market-index-fund-direct-growth"
     },
-    "1371cfd043688ac1142d51d5068e4ef5eebe3b69c71b0253364c0962ad9d31c7": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "b3a27c1430e065c950944902baf9bb667e15fdf5c45ad71802bcf8b4716888f7": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "f720ac0bb440337388226a2f3f7b421acd33feb670614c238dc352577bfc3483": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "60061dabbe58a4a8288b7877ea684dce846d44039f2ffbd291691bf6b1ea717e": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "e3174b29a866d3b541602bead79ca7d576659fa7020cbf6eed0d06e21715124a": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "e18f390b9131140afa3591d579b56a93d1eeecd47d3653389fc34cf5865bf5c1": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "bebc801d51416f763a1c33a77f62b800520296633da50f9886c177fc809bf680": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "450c5ecf16b27149f8bf8c41543d4fb8362225195730026ca99344ef51a5fc11": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "29a0157c991ca4193c24e41853ffd81f5a9956a4047e876b6b089a0acc5e94f0": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "8a2590279eaa4c15ec08b05f6b44c8cd2e28e4255188cbebe46c5f361e040e49": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "0bc9efb7c66f71c239e5d0bc7e75201e39c79dd927c8162fc0f33a6a3fe0f7ca": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "c3b620f44ab8489bed0b18c4de06dd793e3423708dc15a446829193a4737b735": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "da36f5dac5df681ecdcb4f203518500bb326bea16e0702ada8d569b3b0c460e3": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "33c85c0ce1236f6d47ad3c6f2576abbfe6f1f72c1988ae016f343f4e78715077": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "59cb41c7792a01272c12fdcceb988e4766fbcf820c359c0916692544ed91f0af": {
-      "doc_hash": "efaec60f497f783a3f8c41872ff32bd9f6443b590783038bd01b572d352fcb5c",
+    "bbde0af6ad6eb32760f4affca8f093a7458591ad509014705ff7c13c4a0729eb": {
+      "doc_hash": "d870e4f35d3b51024f18bf254fe26e99ab90438e9e2f8f8316d804d744f934c3",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-midsmallcap400-momentum-quality-100-etf-fof-direct-growth"
     },
-    "d41b06e209e73be984c9e21817c67456f802e76fc09a056e8303389bfedf969c": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "b7881a4ef7ffd778f5e0d5dd200c5f85df1ee7c7389eb9d29207471552bb378f": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "25e3ea4df59a85fb52d24e70c1823970cad943a78579787faf7178e882e4eb65": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "f378295036e0916e03495a4879ab90a42c5a2578426fd16eb99c6ce0be43103a": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "2977b93dc36b2bf04cdf66c49c904063d5a848b434607a0535c52dd0c30db10b": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "1493b74dc92514431318d5c33419c3e694808157c59be0b911d791e2d048f816": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "11f152caebea6647761c36e1244509f513e5398415cbffd6127e976f40821b0e": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "212fbf8059508d36cf74a599905c151df9e24721c5020f462e7c1f75c9d8f0fd": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "33db5b446332da992378bf579018da9e88f3618e06170ad003eba8d54c129723": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "0f348a5050bf68a9db93cf1b687d70028bc786a515a42feda8d681de04be9f1f": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "76fc208048a749d3872240751fad8f9f238a1186523de3477ff686bc0c226967": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "3d0740b3eb4907dd58b5eb137df1de34ff3e2a80dd47c7a8e006f722aaf841fe": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "73e20b13f40a75236428f7f4f6c408fff38eb3e0896dc25cd23daafa0c8dddd0": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "94c6335c8e38dfc9698211b0a97c5419a596ee350c4df33526510c89480dfcb5": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "bdc6ecf651428e4bf23eba4455aa8359cab49d0c6c08bebbd9d722b74466bb5f": {
-      "doc_hash": "8dcd264ce9fd6b4912ee82a9e4f772ed2288b3d04baab7cbe12f680419e22c89",
+    "987c496caf4cfaf47a4af81c87e7b9247cb6ffc261d928b8cd4f3f198b189cdb": {
+      "doc_hash": "507318374225fc7c116189fec5e04d925fa7266168a06022ff7fb0676e2ae42a",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nifty-india-new-age-consumption-etf-fof-direct-growth"
     },
-    "e67b50a874a1d06174c49f37ddf1ac96c28eabb24e920d3a23165b6a9f013cd6": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "279615639810f06dade09fbd87a4a80d6b796073470cde11ccf91d633e667261": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "6bcbbe01e3e760fc19a84b354b96ccf0532f6630d48dda960cdada09920e16cc": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "0e13bc3a1b0a76bef063af16cf4a8526fa0b2f71969db9ea229d62a97d867108": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "29a0cf29f37cbed3b5852dd60ed24e6d7935a5e811a7bd818c0561abf7bb2c39": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "c0e9030b9232899de57d440cdf4fda7e48bacb2cf3f83717eea6b092d60ad23d": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "2c4911dc14ce2f6083c550289830cb502dbb4ec2befe821002f2dcf2b7392608": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "adfd37ae00ca0e56ae032c7e1e91bd77f7867f24ca02698311e01a45aca63e4f": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "fb89c71ef8046b3d6b9ea7acc0894565ebaeead169503c58a31a77f6b1307310": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "2ef13f214043dae0c0b54016775a478600e43b5757ad0c6eaa68a4cd06f12abe": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "6467b9d55ef9f5b0b4100d4139c90006a6925e3b617f486ae5922c69bbec6fa9": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "62ba8879df92eba6e9a73bb97191978c24223ec00e920cf612a0d4604d05e399": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
-    "e65150a84774c95f1129ed000b3f8d8e6c341bad325e1160d1da63cb155ec4b1": {
-      "doc_hash": "6076d6cec6f99233e9b35aaa1e7f92318fa0dc3be9cce9ee19f0cc1d25a16df3",
+    "c054cb15e175ec7ae599d52f15f98b45088b15925ddf558ed61c6cfcac331eb7": {
+      "doc_hash": "18d7b4d9941140b42fc8ad35a1ba863677442155ca33fb22dcb486d44b20aa2f",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-nyse-fang-plus-etf-fof-direct-growth"
     },
     "de63e52b5ad674ff2ffe0d424b8d661cfb9342a0204593687fb269c3118bd8c8": {
@@ -1533,60 +1533,60 @@
       "doc_hash": "4abc7c650750840c3ed5292fc8abe05e42ae9d979bcd46ea687fa214dfcce265",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-hang-seng-tech-etf-fof-direct-growth"
     },
-    "70b886444fb2fd59bf4984d84798744aaad52f9df9603e152c6f2108d11cc974": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "dbc2ba98cbdb50aa94d27d8425fa9c2f466cdbd77020d5a787d1fc32cee2e0ff": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "198e407c7d2d45802b9ce04bdab3b43a45f71b402a7d5640a53dabe62486c4ab": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "e94479ba367e771054af07888ef2ccb025aa252060db93ba6a93cee2ef1e53e8": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "dc61262b833193d4007eb66bfd45ffe09a52230bd43433dbd934f18e57dcc3bf": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "0090176073d9507d5cc1eaa7eff1367ab3cc7199baf8075ad5bc4698b51ee57d": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "7f1171e0bf95b431c0c0e4997c89b767d107186574d3b6911a7b0a94dbd678d0": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "f058856b06d69f54311cebd2c5afcfb02b880652f13f6c6b49a99b0b273e66a0": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "3c970c315c5f91c59c95aa24984e16105520c182c85e217bea594d6051848ead": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "3378816ce890b6551fcd37cda79ded5298d5ca2f90bc3b4eef1ea42ba197bb6a": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "7ee18407f13fec0651c9e0f2f28a9e41c11ffb7219c561008e46125432ec01a7": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "63b45a44f01defdef5d65d8603096ee328800c03557b59bd51315b00832f4ced": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "60f858a7c1384ca2bc9052c749ae0a183d55f02c1d37816a95d3fb3b6365a5f9": {
-      "doc_hash": "7df4da7bcfc7e19d8d600ed66ec82df062d17e825a8a03d6433509a62f5ff71c",
+    "3c3d7bc96d8c4c934f6c00c19364655dc33ac2242b6ed68676caab8db577cbed": {
+      "doc_hash": "a0f487850c2565829b86677a4dfee1824c53c05b73749e5ee48a638c06eb69ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-s-p-500-top-50-etf-fof-direct-growth"
     },
-    "192d7af716cee94c4b591ea5358d76fe9265ca6afd0f1913d38538c2cc48b8c9": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "ac52a43a70836836e8347defdc81610a9b6d0aa2e27a111ab5934d7a1f422f41": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "d5782b602bbb2b633eebe45d9bac5f0be9339fd8d5829b7ce41dc55f6897a8e0": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "4988a4fbd5e85c204743a718f5c3108663c5441570c9f0dbe656111a36516472": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "955a1f89516d4d97e83fd65216691a3e0d19bba458968dae9c618c2e27bb0d37": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "26727bcd7237556b7d95075373d04dd2c37844aa29ede73100d6d6f9f401512f": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "7ea844d7856d2ee89f08cf961503c7a75aa10f74c6c85ed2f0ba9113cfffacdc": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "b393c03f22b612f1c8fa8f103852a7d42409e0c1d65cfa6b03d311913eab21a2": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "83f524e35382e198038670d1fb12ad91226a75fd86bc858f67d15a2d6022080d": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "fcbd2d596dc9617512aefe0d163b28de02ece90afd724d904123fc00e00fbe41": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "636bed55907b0d002c8c96f807f4548c7e5760b2b180418bd2857acd7807f355": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "a49070b99d92efc1e5c3b4392cb943fa8af092c8fa15bf241deb950cbe85211d": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
-    "146c50ffc7fc8f4bb7fc6b430ee811aa97b7e6cdee713a6f58b4dfc82d6b3c85": {
-      "doc_hash": "b3cab230bf88fc6cc89575843b0bd3fcf4826b29a13e350105207685c3e04cf6",
+    "86e080ad230d19f2d422e645383fcc3a81b678d9670cb93ad5c5fd210c2b6b40": {
+      "doc_hash": "2d480dc5238710f2e55d6736cd465be90b81f1486f5019b118fe21a4083ea2ff",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-global-x-artificial-intelligence-technology-etf-fof-direct-growth"
     },
     "af746de6b30f24566ab5b2e30a076d0a0962858b405392943c5b2b9739c2308e": {
@@ -1989,48 +1989,48 @@
       "doc_hash": "ac83e5ce7f989989746d440f7b29fe1da588ed9a4ecf2bc0809ee1f26b8ebce2",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-banking-and-psu-fund-direct-growth"
     },
-    "5173f77b798ba1be2da48539a0695ce2ae3807d4ad07755c5caca9156a79ccf2": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "0256f5a98b5ddf295b00ddb82b4ad0444b4f050a851d755e524b22fe36df2aa0": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "e052505176a6b61345f848b805f58b7ab97c10a01b6e3dc87ff5cbd180a8e13f": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "c0de842eccd0c4d7872a272d5392711d6ee27556c4023151124457635838b900": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "550b3cf9c240865006125818ea817481a5b502b7164b70beb5492a394db7bac5": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "933de5a4a91fc98cf68e1f7692398df671ca4af4d54a380fa390862c269682f6": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "f3c72d67b333d344a5e53830502699bfef61f85d69df524ce14e28971bc07c90": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "ee31806f5819d8749b6a92aba197ca8b2a447045631f757a13abeb09539f4c54": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "e05d58deae1bc362be185abfab4fee6433d9463cc411b8e6ac9fcbfbadba7632": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "6753b830d4e7b63df6caf9872d90680aab8899dccb7f52ca62faa8cf822cf89b": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "22131d7a4dde59b56b31451bc1ca6e20168b61796741263a892df14b2eaf05d1": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "d6145b502be3771685c7f741d12949fdb4cd1862d8b44635c8b7d43f116320df": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "0bceea6f36ac5c5f10368e303158b6cf012039e23152618d91e38407eeb1458f": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "182872c93e8c729a930c8b52557920a5940b2ae8c6e7d4072aac2b43d89919e4": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "f71918e386da0d44af7c03172c6532fc64774266f91e6b17591535753cee15df": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "191877a798633868930712625a31ba4245687ee6ddb117901a94efa2afaa9251": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "a74c5740d4ad28596f96bca50d5b8d399cd43f56e14330714a10941550df6c67": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "640eb61e402a5d3ef788b5d1de9e09391417656c20bd8d4506985c8f078dc3df": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "fb7fa95bb227df88a90592ec90958da430847210efcd406f1ff9986505ec3f98": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "61bcc60274f0103fbfbc0d25d9d79c9490eb2a44fef126f77a00eed7a43d753a": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
-    "7fd1b81681d5d47a44b3acd6eabec87f2e9450b4a5a61d3ac4419d59c98d0440": {
-      "doc_hash": "f4c70b505739b047a876f88a1a37c5ba5a1f325d085718a7030b38367811b226",
+    "5639e3bbe895023f783d78cdf5994b72ef3bf3335a32a2bf9383ba56c6ec25a7": {
+      "doc_hash": "a52d87105b8cb21751044204ebd8577e8d5103fe7766aff5daa938012de53d82",
       "source_url": "https://groww.in/mutual-funds/mirae-asset-crisil-ibx-financial-services-9-12-months-debt-index-fund-direct-growth"
     },
     "2c96b7d98653292752f6a774958a845ec2b1d033a79643c216fbcbd5c6b1b8f6": {
