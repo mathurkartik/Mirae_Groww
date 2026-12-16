@@ -1,15 +1,15 @@
 {
-  "run_id": "49824645624",
-  "pipeline_run_at": "2026-12-16T14:55:19Z",
+  "run_id": "49825751044",
+  "pipeline_run_at": "2026-12-16T15:00:25Z",
   "triggered_by": "workflow_dispatch",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_version": "2026-04",
   "counts": {
-    "new": 131,
+    "new": 0,
     "updated": 0,
-    "unchanged": 293,
-    "deleted": 131,
-    "total_in_collection": 4562
+    "unchanged": 424,
+    "deleted": 0,
+    "total_in_collection": 4466
   },
   "urls_processed": 36,
   "chunk_ids": [
